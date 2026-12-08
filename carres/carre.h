@@ -56,5 +56,10 @@ public:
     // Sortie : périmètre en pixels (entier)
     int Perimetre();
 
+    // Indique si le point (px, py) se trouve à l'intérieur ou sur le bord du carré
+    // Entrée : px (abscisse du point), py (ordonnée du point)
+    // Sortie : true si le point est dans le carré, false sinon
+    bool EstDansCarre(int px, int py);
+
 
 };

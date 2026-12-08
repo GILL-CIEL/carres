@@ -43,3 +43,6 @@ int CCarre::Surface() {
 int CCarre::Perimetre() {
     return 4 * cote;
 }
+bool CCarre::EstDansCarre(int px, int py) {
+    return (px >= sx && px <= sx + cote) && (py >= sy && py <= sy + cote);
+}

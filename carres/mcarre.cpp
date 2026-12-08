@@ -14,5 +14,12 @@ int main() {
     cout << ", cote = " << c1.GetCote() << endl;
     cout << "Surface du carre : " << c1.Surface() << endl;
     cout << "Perimetre du carre : " << c1.Perimetre() << endl << endl;
+    if (c1.EstDansCarre(10, 10)) {
+        cout << "Le point (10, 10) est dans le carre." << endl;
+    }
+    else {
+        cout << "Le point (10, 10) n'est pas dans le carre." << endl;
+    }
+    cout << endl;
     return 0;
 }
