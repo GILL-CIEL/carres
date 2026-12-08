@@ -1,5 +1,5 @@
 #include "carre.h"
-
+using namespace std;
 int main() {
     CCarre c1;
     c1.Setsx(10);
@@ -7,5 +7,8 @@ int main() {
     c1.Setcote(50);
     c1.Afficher();
 
+    cout << "Valeurs Get -> sx = " << c1.Getsx() << endl;
+    cout << ", sy = " << c1.Getsy() << endl;
+    cout << ", cote = " << c1.GetCote() << endl;
     return 0;
 }

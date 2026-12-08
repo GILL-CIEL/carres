@@ -1,5 +1,17 @@
 #include "carre.h"
 
+int CCarre::Getsx() {
+    return sx;
+}
+
+int CCarre::Getsy() {
+    return sy;
+}
+
+int CCarre::GetCote() {
+    return cote;
+}
+
 void CCarre::Setsx(int sx1) {
     sx = sx1;
 }
@@ -16,4 +28,5 @@ void CCarre::Afficher() {
     std::cout << "Carre -> sx = " << sx
         << ", sy = " << sy
         << ", cote = " << cote << std::endl;
+
 }

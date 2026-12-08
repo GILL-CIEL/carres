@@ -5,6 +5,21 @@ private:
     int sy;   // Ordonnée du sommet supérieur gauche 
     int cote; // Longueur du côté du carré 
 public:
+
+    // Retourne la position horizontale (X) du carré
+    // Entrée : aucune
+    // Sortie : valeur de sx (entier)
+    int Getsx();
+
+    // Retourne la position verticale (Y) du carré
+    // Entrée : aucune
+    // Sortie : valeur de sy (entier)
+    int Getsy();
+
+    // Retourne la longueur du côté du carré
+    // Entrée : aucune
+    // Sortie : valeur de cote (entier)
+    int GetCote();
     // Définit la position horizontale (X) du carré
     // Entrée : sx1 (nouvelle position X en pixels)
     // Sortie : aucune
