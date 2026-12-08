@@ -4,4 +4,24 @@ private:
     int sx;   // Abscisse du sommet supérieur gauche
     int sy;   // Ordonnée du sommet supérieur gauche 
     int cote; // Longueur du côté du carré 
+public:
+    // Définit la position horizontale (X) du carré
+    // Entrée : sx1 (nouvelle position X en pixels)
+    // Sortie : aucune
+    void Setsx(int sx1);
+
+    // Définit la position verticale (Y) du carré
+    // Entrée : sy1 (nouvelle position Y en pixels)
+    // Sortie : aucune
+    void Setsy(int sy1);
+
+    // Définit la taille du côté du carré
+    // Entrée : cote1 (nouvelle longueur en pixels)
+    // Sortie : aucune
+    void Setcote(int cote1);
+
+    // Affiche la position et la taille du carré dans la console
+    // Entrée : aucune
+    // Sortie : aucune
+    void Afficher();
 };
