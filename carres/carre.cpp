@@ -36,3 +36,7 @@ void CCarre::Deplacer(int dx, int dy) {
     sx = sx + dx;
     sy = sy + dy;
 }
+
+int CCarre::Surface() {
+    return cote * cote;
+}

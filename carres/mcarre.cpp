@@ -12,5 +12,6 @@ int main() {
     cout << "Valeurs Get -> sx = " << c1.Getsx() << endl;
     cout << ", sy = " << c1.Getsy() << endl;
     cout << ", cote = " << c1.GetCote() << endl;
+    cout << "Surface du carre : " << c1.Surface() << endl;
     return 0;
 }

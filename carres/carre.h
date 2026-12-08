@@ -20,6 +20,12 @@ public:
     // Entrée : aucune
     // Sortie : valeur de cote (entier)
     int GetCote();
+
+    // Calcule et retourne la surface du carré
+    // Entrée : aucune
+    // Sortie : surface en pixels carrés (entier)
+    int Surface();
+
     // Définit la position horizontale (X) du carré
     // Entrée : sx1 (nouvelle position X en pixels)
     // Sortie : aucune
@@ -44,4 +50,6 @@ public:
     // Entrée : dx (déplacement horizontal), dy (déplacement vertical)
     // Sortie : aucune
     void Deplacer(int dx, int dy);
+
+
 };
