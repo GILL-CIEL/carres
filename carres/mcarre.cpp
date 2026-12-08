@@ -6,6 +6,8 @@ int main() {
     c1.Setsy(20);
     c1.Setcote(50);
     c1.Afficher();
+    c1.Deplacer(15, -5);
+    c1.Afficher();
 
     cout << "Valeurs Get -> sx = " << c1.Getsx() << endl;
     cout << ", sy = " << c1.Getsy() << endl;

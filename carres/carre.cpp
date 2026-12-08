@@ -29,4 +29,10 @@ void CCarre::Afficher() {
         << ", sy = " << sy
         << ", cote = " << cote << std::endl;
 
+
+}
+
+void CCarre::Deplacer(int dx, int dy) {
+    sx = sx + dx;
+    sy = sy + dy;
 }

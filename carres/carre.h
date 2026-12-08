@@ -39,4 +39,9 @@ public:
     // Entrée : aucune
     // Sortie : aucune
     void Afficher();
+
+    // Déplace le carré de dx en X et dy en Y
+    // Entrée : dx (déplacement horizontal), dy (déplacement vertical)
+    // Sortie : aucune
+    void Deplacer(int dx, int dy);
 };
