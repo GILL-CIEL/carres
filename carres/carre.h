@@ -51,5 +51,10 @@ public:
     // Sortie : aucune
     void Deplacer(int dx, int dy);
 
+    // Calcule et retourne le périmètre du carré
+    // Entrée : aucune
+    // Sortie : périmètre en pixels (entier)
+    int Perimetre();
+
 
 };

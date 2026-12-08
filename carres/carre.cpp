@@ -40,3 +40,6 @@ void CCarre::Deplacer(int dx, int dy) {
 int CCarre::Surface() {
     return cote * cote;
 }
+int CCarre::Perimetre() {
+    return 4 * cote;
+}

@@ -13,5 +13,6 @@ int main() {
     cout << ", sy = " << c1.Getsy() << endl;
     cout << ", cote = " << c1.GetCote() << endl;
     cout << "Surface du carre : " << c1.Surface() << endl;
+    cout << "Perimetre du carre : " << c1.Perimetre() << endl << endl;
     return 0;
 }
